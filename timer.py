@@ -3,3 +3,5 @@ def tick(n):
 
 def remaining(n):
     return max(0, n)
+
+# auto mode change
